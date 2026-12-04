@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARWARD SURVEY — A discovery pays for the next jump</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #040711;
+    display: grid;
+    place-items: center;
+  }
+  #game {
+    width: 100vw;
+    height: 100vh;
+    max-width: 177.78vh;
+    max-height: 56.25vw;
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  #game:focus-visible {
+    outline: 3px solid #38e8ff;
+    outline-offset: -3px;
+  }
+  .visually-hidden:where(:not(:focus-within, :active)) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" tabindex="0" aria-label="STARWARD SURVEY: A discovery pays for the next jump. Fly KESTREL with WASD or arrow keys, hold Space to scan planets, E to sample sites, Tab for the Star Map, and M to mute audio."></canvas>
+  <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
