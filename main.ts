@@ -1,4 +1,5 @@
 // STARWARD SURVEY: A discovery pays for the next jump — 24 star systems / 156 planets / 620 sites / 128 discoveries / 60 medals
+// Entry for make.fun best-space-exploration-game-20261204-1200. The survey loop is scan, discover, jump: finds refuel the Kestrel.
 // Offline deterministic 2D space exploration game (HTML5 Canvas 1280x720 + WebAudio synth, zero network/assets).
 // Controls: WASD/Arrows or drag thrust, Space scan planet, E sample site, Tab/J star map, 1/2/3 route select, P pause, M mute.
 // Packages game/ and screenshots/ into /output and writes /output/dossier.json using vendor/makefun-game.ts.
